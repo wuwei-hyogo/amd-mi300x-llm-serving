@@ -1,0 +1,27 @@
+# Secrets — never commit these
+.env
+*.pem
+*.key
+
+# Runtime output
+logs/
+*.log
+nohup.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model caches / weights (huge, live on the droplet's scratch disk)
+hf_cache/
+models/
+*.safetensors
+*.gguf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
